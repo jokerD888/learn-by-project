@@ -87,9 +87,10 @@ python scripts/init_learning_project.py \
 写完一课立即：
 1. 跑该课入口验证通过
 2. 跑全量类型检查 / lint
-3. 提交：`feat: lesson NN - <topic>`
+3. **对照 `references/lesson-completeness.md` 自检深度**：概念→用法→坑点→解法三段是否完整？该课角色（并发/接口/错误/IO）的强制覆盖维度是否全有？
+4. 提交：`feat: lesson NN - <topic>`
 
-详细写作准则见 `references/writing-style.md`，反例见 `references/anti-patterns.md`。
+详细写作准则见 `references/writing-style.md`，深度标准见 `references/lesson-completeness.md`，反例见 `references/anti-patterns.md`。
 
 ✅ Checkpoint：每课写完都要求用户确认"继续下一课"，不擅自连写。
 
@@ -122,6 +123,7 @@ python scripts/init_learning_project.py \
 | `references/curriculum-design.md` | 不同技术的课表切分思路 |
 | `references/writing-style.md` | 精炼写作的具体规则 |
 | `references/anti-patterns.md` | 常见啰嗦/失焦反例 |
+| `references/lesson-completeness.md` | 每课内容深度标准：三段式+四类课强制维度 |
 
 ## 风格锚点（已被验证的真实项目）
 

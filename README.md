@@ -50,7 +50,8 @@ learn-by-project/
 └── references/
     ├── curriculum-design.md       how to slice a topic into 8–16 lessons
     ├── writing-style.md           concise-by-default writing rules
-    └── anti-patterns.md           verbose / unfocused examples to avoid
+    ├── anti-patterns.md           verbose / unfocused examples to avoid
+    └── lesson-completeness.md     depth standard: every lesson must have concept→usage→pitfall→fix
 ```
 
 ## Design philosophy (brutal version)
